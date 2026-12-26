@@ -1,0 +1,207 @@
+{
+  "brand": {
+    "name": "ALL IN ONE",
+    "tagline": "Every Digital Tool. One Simple Platform.",
+    "shortDescription": "Fast, private, browser-friendly tools for file transfer, PDFs, images, passport photos, printing, and everyday calculations — with zero registration."
+  },
+  "nav": {
+    "home": "Home",
+    "allTools": "All Tools",
+    "fileTransfer": "File Transfer",
+    "pdfTools": "PDF Tools",
+    "imageTools": "Image Tools",
+    "passportPhoto": "Passport Photo",
+    "printingTools": "Printing Tools",
+    "documentTools": "Document Tools",
+    "calculators": "Calculators",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle color theme",
+    "searchPlaceholder": "Search tools (e.g. merge PDF, passport photo, QR)..."
+  },
+  "hero": {
+    "title": "Every Digital Tool. One Simple Platform.",
+    "subtitle": "Transfer files between devices, edit PDFs and images, prepare passport-size print sheets, and run everyday calculators without creating an account.",
+    "primaryCta": "Explore All Tools",
+    "secondaryCta": "Transfer a File",
+    "noResults": "No tools matched your search. Try \"PDF\", \"photo\", \"QR\", or \"calculator\".",
+    "quickAccess": "Popular right now"
+  },
+  "trust": {
+    "noAccountTitle": "No Account Needed",
+    "noAccountDesc": "Open any tool and start immediately with zero sign-up forms.",
+    "autoDeleteTitle": "Temporary Storage",
+    "autoDeleteDesc": "Uploaded files expire automatically and are deleted from private storage.",
+    "bilingualTitle": "English & Hindi",
+    "bilingualDesc": "Built clearly for everyday users across India on mobile and desktop.",
+    "printReadyTitle": "Print-Ready Output",
+    "printReadyDesc": "Accurate 300 DPI passport photos, 4×6 sheets, and A4 layouts."
+  },
+  "sections": {
+    "categoriesTitle": "Browse by Category",
+    "categoriesSubtitle": "Organized into practical modules so you can find the right utility in seconds.",
+    "popularTitle": "Most Used Utilities",
+    "popularSubtitle": "Core workflows designed for speed on phones, laptops, and cyber cafes.",
+    "howTitle": "How It Works",
+    "howSubtitle": "Simple three-step workflow across every file, PDF, and image tool.",
+    "step1Title": "1. Choose a Tool",
+    "step1Desc": "Pick the utility you need from the directory — no login required.",
+    "step2Title": "2. Upload or Enter Data",
+    "step2Desc": "Add your file or input values with clear format and size guidance.",
+    "step3Title": "3. Download & Go",
+    "step3Desc": "Save your result instantly. Temporary server files are auto-deleted.",
+    "viewAll": "View all",
+    "toolsCount": "{count} tools",
+    "available": "Ready",
+    "planned": "Phase Rollout",
+    "comingSoon": "Coming Soon",
+    "relatedTools": "Related Tools",
+    "howToUse": "How to Use",
+    "faqTitle": "Frequently Asked Questions",
+    "privacyNote": "Privacy Notice: This service is intended for temporary file processing and sharing. Do not upload confidential documents you cannot risk exposing.",
+    "openTool": "Open category",
+    "allCategories": "All categories",
+    "filterLabel": "Filter tools by category"
+  },
+  "categoryPage": {
+    "emptyTitle": "Tools in this module are being connected",
+    "emptyDesc": "We are rolling out processing engines phase by phase so every launched tool is reliable, fast, and secure.",
+    "roadmapLabel": "Planned Status",
+    "readyBadge": "Ready in Phase {phase}",
+    "deferredBadge": "Optional Add-on (v1.2)"
+  },
+  "homeStats": {
+    "targetTools": "Planned Tools",
+    "visitorAccounts": "Visitor Registrations",
+    "languages": "Languages",
+    "availability": "Online Target"
+  },
+  "footer": {
+    "toolsHeading": "Tool Modules",
+    "companyHeading": "Platform",
+    "legalHeading": "Legal & Policies",
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "disclaimer": "Disclaimer",
+    "cookiePolicy": "Cookie Policy",
+    "copyright": "© {year} ALL IN ONE. All rights reserved.",
+    "note": "Temporary utility processing only. Files uploaded for transfer or conversion are automatically removed after expiration."
+  },
+  "pages": {
+    "about": {
+      "title": "About ALL IN ONE",
+      "description": "Learn why we built ALL IN ONE — a fast, zero-registration digital utility platform in English and Hindi.",
+      "sections": [
+        {
+          "heading": "Our Mission",
+          "body": "Everyday digital tasks — sharing a document from phone to laptop, compressing a PDF for a job portal, resizing a photo, or preparing a passport-size print sheet — should not require paid subscriptions, confusing ads, or mandatory account sign-ups. ALL IN ONE brings essential digital utilities together in one clean, mobile-friendly platform."
+        },
+        {
+          "heading": "Built for Privacy & Simplicity",
+          "body": "Visitors can use every public tool without creating an account. Files uploaded for transfer or conversion are kept in private temporary storage, served via short-lived links, and automatically deleted after their expiry period ends."
+        },
+        {
+          "heading": "English & Hindi Accessibility",
+          "body": "We provide clear instructions, labels, and frequently asked questions in both English and Hindi so students, families, small offices, and print shops can work confidently on any device."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Get in touch with the ALL IN ONE team for support, feedback, tool requests, or policy questions.",
+      "emailLabel": "Support Email",
+      "emailValue": "support@allinonetools.example",
+      "responseTime": "We typically review inquiries within 2–3 business days.",
+      "noteHeading": "What to include in your message",
+      "noteBody": "Please share the tool name, device/browser used, and a brief description of the issue or feature suggestion. Never send sensitive passwords, banking details, or private identity documents via email."
+    },
+    "privacyPolicy": {
+      "title": "Privacy Policy",
+      "description": "How ALL IN ONE handles temporary files, minimal analytics, cookies, and visitor privacy.",
+      "sections": [
+        {
+          "heading": "No Visitor Accounts",
+          "body": "ALL IN ONE does not require visitors to register, sign in, or submit personal profiles to use public tools."
+        },
+        {
+          "heading": "Temporary File Handling",
+          "body": "Files uploaded for transfer or conversion are stored privately solely to complete the requested operation. They are automatically deleted from storage and metadata records once the configured expiration window ends or a one-time link is consumed. Please avoid uploading highly confidential government, legal, or financial documents."
+        },
+        {
+          "heading": "Anonymous Analytics",
+          "body": "We may record aggregated, non-personal usage counts (such as which tools are used and in which language) to improve reliability and prioritize new features."
+        },
+        {
+          "heading": "Advertising & Cookies",
+          "body": "When advertising services such as Google AdSense are enabled in the future, third-party vendors may use cookies to serve relevant ads according to applicable policies and user consent preferences. You can control cookies at any time through your browser settings."
+        },
+        {
+          "heading": "Policy Updates",
+          "body": "We may update this Privacy Policy as new tools or compliance requirements are introduced. Changes will be posted on this page with the updated effective date."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "description": "Terms governing your use of the ALL IN ONE website and digital utility tools.",
+      "sections": [
+        {
+          "heading": "Acceptable Use",
+          "body": "You agree to use ALL IN ONE only for lawful purposes. Uploading malware, illegal content, infringing material, or attempting to abuse upload quotas, rate limits, or server infrastructure is strictly prohibited."
+        },
+        {
+          "heading": "Temporary Processing Only",
+          "body": "ALL IN ONE is not a permanent cloud backup service. Always keep your own original copy of every file you upload or generate."
+        },
+        {
+          "heading": "Service Availability",
+          "body": "Tools are provided on an \"as is\" and \"as available\" basis. We work to maintain high availability, but occasional maintenance, updates, or third-party outages may interrupt access."
+        },
+        {
+          "heading": "Limitation of Liability",
+          "body": "To the fullest extent permitted by law, ALL IN ONE is not liable for data loss, printing mismatches, or portal rejections resulting from using tool outputs. Always verify final dimensions, file sizes, and document clarity before official submission."
+        }
+      ]
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "description": "Important disclaimers regarding official document formats, passport presets, and tool outputs.",
+      "sections": [
+        {
+          "heading": "Official Requirements",
+          "body": "Passport photo presets, exam photo dimensions, and compression settings are provided as convenient helper templates. Official requirements from government portals and embassies can change at any time — please verify the latest guidelines before submitting any application."
+        },
+        {
+          "heading": "No Legal or Financial Advice",
+          "body": "Calculators, converters, and informational guides on ALL IN ONE are for general convenience and educational use only, and do not constitute legal, tax, medical, or financial advice."
+        },
+        {
+          "heading": "External Links & Ads",
+          "body": "If the site displays third-party links or advertisements in the future, ALL IN ONE does not endorse or assume responsibility for external websites, products, or services."
+        }
+      ]
+    },
+    "cookiePolicy": {
+      "title": "Cookie Policy",
+      "description": "Information about essential cookies, preferences, and future advertising cookies on ALL IN ONE.",
+      "sections": [
+        {
+          "heading": "Essential Preferences",
+          "body": "We use lightweight browser storage and essential cookies only to remember interface preferences such as your chosen language (English or Hindi) and color theme (Light or Dark mode)."
+        },
+        {
+          "heading": "Security Cookies",
+          "body": "Secure HTTP-only session cookies are used strictly for the site administrator panel and are never issued to regular public tool visitors."
+        },
+        {
+          "heading": "Advertising Cookies (Future)",
+          "body": "If Google AdSense is activated after eligibility approval, Google and partner vendors may set cookies to measure performance or personalize ads in compliance with local privacy laws. Consent controls will be provided where required."
+        }
+      ]
+    }
+  },
+  "lastUpdated": "Last updated: December 2026"
+}

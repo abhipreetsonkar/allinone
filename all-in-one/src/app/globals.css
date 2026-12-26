@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --brand-navy: #0f2744;
+  --brand-navy-hover: #1e3a8a;
+  --brand-sky: #0284c7;
+  --brand-green: #16a34a;
+}
+
+.dark {
+  --bg-page: #0b1220;
+  --bg-surface: #111c30;
+  --bg-subtle: #17253d;
+  --border-subtle: #243554;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --brand-navy: #38bdf8;
+  --brand-navy-hover: #7dd3fc;
+  --brand-sky: #38bdf8;
+  --brand-green: #22c55e;
+}
+
+@theme inline {
+  --color-background: var(--bg-page);
+  --color-surface: var(--bg-surface);
+  --color-subtle: var(--bg-subtle);
+  --color-border-subtle: var(--border-subtle);
+  --color-foreground: var(--text-primary);
+  --color-muted: var(--text-secondary);
+  --font-sans: var(--font-inter), var(--font-noto-devanagari), ui-sans-serif,
+    system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-inter), var(--font-noto-devanagari), ui-sans-serif,
+    system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
